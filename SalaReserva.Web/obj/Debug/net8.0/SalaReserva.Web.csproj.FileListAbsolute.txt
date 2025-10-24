@@ -1,0 +1,368 @@
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\appsettings.json
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\SalaReserva.Web.staticwebassets.runtime.json
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\SalaReserva.Web.staticwebassets.endpoints.json
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\SalaReserva.Web.exe
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\SalaReserva.Web.deps.json
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\SalaReserva.Web.runtimeconfig.json
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\SalaReserva.Web.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\SalaReserva.Web.pdb
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Humanizer.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Extensions.WebEncoders.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\salasReservas.Domain.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\salasReservas.Infrastructure.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\salasReservas.Interfaces.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\salasReservas.Repositories.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\salasReservas.Services.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\salasReservas.Services.pdb
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\salasReservas.Interfaces.pdb
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\salasReservas.Domain.pdb
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\salasReservas.Infrastructure.pdb
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\bin\Debug\net8.0\salasReservas.Repositories.pdb
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaReserva.Web.csproj.AssemblyReference.cache
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaReserva.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaReserva.Web.AssemblyInfoInputs.cache
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaReserva.Web.AssemblyInfo.cs
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaReserva.Web.csproj.CoreCompileInputs.cache
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaReserva.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaReserva.Web.RazorAssemblyInfo.cache
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaReserva.Web.RazorAssemblyInfo.cs
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\scopedcss\bundle\SalaReserva.Web.styles.css
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\scopedcss\projectbundle\SalaReserva.Web.bundle.scp.css
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaRese.485E10F2.Up2Date
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaReserva.Web.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\refint\SalaReserva.Web.dll
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaReserva.Web.pdb
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\SalaReserva.Web.genruntimeconfig.cache
+C:\Users\mnico\Desktop\salasReservas2\SalaReserva.Web\obj\Debug\net8.0\ref\SalaReserva.Web.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\appsettings.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\SalaReserva.Web.staticwebassets.endpoints.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\SalaReserva.Web.staticwebassets.runtime.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\SalaReserva.Web.exe
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\SalaReserva.Web.deps.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\SalaReserva.Web.runtimeconfig.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\SalaReserva.Web.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\SalaReserva.Web.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Extensions.WebEncoders.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\salasReservas.Domain.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\salasReservas.Infrastructure.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\salasReservas.Interfaces.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\salasReservas.Repositories.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\salasReservas.Services.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\salasReservas.Services.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\salasReservas.Interfaces.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\salasReservas.Domain.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\salasReservas.Infrastructure.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\bin\Debug\net8.0\salasReservas.Repositories.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaReserva.Web.csproj.AssemblyReference.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaReserva.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaReserva.Web.AssemblyInfoInputs.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaReserva.Web.AssemblyInfo.cs
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaReserva.Web.csproj.CoreCompileInputs.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaReserva.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaReserva.Web.RazorAssemblyInfo.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaReserva.Web.RazorAssemblyInfo.cs
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\scopedcss\bundle\SalaReserva.Web.styles.css
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\scopedcss\projectbundle\SalaReserva.Web.bundle.scp.css
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaRese.485E10F2.Up2Date
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaReserva.Web.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\refint\SalaReserva.Web.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaReserva.Web.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\SalaReserva.Web.genruntimeconfig.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salareserva.web\obj\Debug\net8.0\ref\SalaReserva.Web.dll

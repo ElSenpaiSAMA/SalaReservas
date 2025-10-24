@@ -1,0 +1,38 @@
+@page
+@model salasReservas.Web.Pages.Account.LogoutModel
+
+@{
+    ViewData["Title"] = "Cerrar Sesión";
+}
+
+<div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-md w-full space-y-8">
+        <div class="text-center">
+            <h2 class="text-3xl font-extrabold text-white">Cerrar sesión</h2>
+            <p class="mt-2 text-sm text-gray-400">
+                ¿Estás seguro de que quieres cerrar sesión?
+            </p>
+        </div>
+
+        <div class="metal-accent glass p-8 rounded-xl">
+            <form method="post" class="space-y-6">
+                <div class="text-center">
+                    <p class="text-gray-300 mb-6">
+                        Al cerrar sesión, tendrás que volver a iniciar sesión para acceder a tu cuenta.
+                    </p>
+                </div>
+
+                <div class="flex space-x-4">
+                    <button type="submit" 
+                            class="flex-1 flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-sm font-medium text-white bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500 transition">
+                        Sí, cerrar sesión
+                    </button>
+                    <a href="~/Index" 
+                       class="flex-1 flex justify-center py-3 px-4 border border-white/20 rounded-lg shadow-sm text-sm font-medium text-white bg-transparent hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition">
+                        Cancelar
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

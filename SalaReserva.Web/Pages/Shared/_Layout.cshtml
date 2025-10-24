@@ -1,0 +1,136 @@
+﻿@inherits Microsoft.AspNetCore.Mvc.Razor.RazorPage<dynamic>
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Sala de Reservas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+          background: radial-gradient(ellipse at 10% 10%, rgba(255,255,255,0.02), transparent 20%),
+                      linear-gradient(180deg, #0b0b0d 0%, #111216 40%, #0d0d0f 100%);
+          color: #e6eef6;
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+        }
+        .metal-accent {
+          background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 50%, rgba(255,255,255,0.01) 100%);
+          border: 1px solid rgba(255,255,255,0.08);
+          box-shadow: 0 8px 32px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.1);
+          backdrop-filter: blur(10px);
+        }
+        .glass {
+          backdrop-filter: blur(12px) saturate(150%);
+        }
+        .btn-primary {
+          background: linear-gradient(135deg, rgba(59, 130, 246, 0.8) 0%, rgba(37, 99, 235, 0.9) 100%);
+          border: 1px solid rgba(59, 130, 246, 0.3);
+          box-shadow: 0 4px 16px rgba(59, 130, 246, 0.2);
+        }
+        .btn-primary:hover {
+          background: linear-gradient(135deg, rgba(59, 130, 246, 0.9) 0%, rgba(37, 99, 235, 1) 100%);
+          box-shadow: 0 6px 20px rgba(59, 130, 246, 0.3);
+        }
+        .input-field {
+          background: rgba(0,0,0,0.3);
+          border: 1px solid rgba(255,255,255,0.1);
+          backdrop-filter: blur(8px);
+        }
+        .input-field:focus {
+          border-color: rgba(59, 130, 246, 0.5);
+          box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+    </style>
+</head>
+<body class="h-full min-h-screen antialiased text-gray-200 pb-8">
+    <header class="metal-accent glass sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-4">
+                    <div class="text-xl font-semibold tracking-wide pl-1">
+                        <span class="text-white">Sala de Reservas</span>
+                    </div>
+                </div>
+                <nav class="hidden md:flex items-center space-x-4">
+                    <a href="~/Index" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-white/5 transition">Inicio</a>
+                    <a href="~/Reservations" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-white/5 transition">Reservas</a>
+                    <a href="~/Salas" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-white/5 transition">Salas</a>
+                    
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a href="~/Admin/Rooms" class="px-3 py-2 rounded-md text-sm font-medium hover:bg-white/5 transition">Gestión Salas</a>
+                    }
+                    
+                    @if (User.Identity?.IsAuthenticated == true)
+                    {
+                        <form method="post" asp-page="/Account/Logout" class="inline">
+                            <button type="submit" class="px-3 py-2 rounded-md text-sm font-medium bg-gradient-to-r from-red-600/40 to-red-500/30 hover:from-red-500/50 hover:to-red-400/30 transition">
+                                Cerrar Sesión
+                            </button>
+                        </form>
+                    }
+                    else
+                    {
+                        <a href="~/Account/Login" class="px-3 py-2 rounded-md text-sm font-medium bg-gradient-to-r from-gray-700/40 to-gray-600/30 hover:from-gray-600/50 hover:to-gray-500/30 transition">Login</a>
+                        <a href="~/Account/Register" class="px-3 py-2 rounded-md text-sm font-medium bg-gradient-to-r from-blue-600/40 to-blue-500/30 hover:from-blue-500/50 hover:to-blue-400/30 transition">Registro</a>
+                    }
+                </nav>
+                <div class="md:hidden">
+                    <button id="mobileMenuButton" class="p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden border-t border-white/4">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="~/Index" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">Inicio</a>
+                <a href="~/Reservations" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">Reservas</a>
+                <a href="~/Salas" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">Salas</a>
+                
+                @if (User.IsInRole("Admin"))
+                {
+                    <a href="~/Admin/Rooms" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">Gestión Salas</a>
+                }
+                
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    <form method="post" asp-page="/Account/Logout" class="block">
+                        <button type="submit" class="w-full text-left px-3 py-2 rounded-md text-base font-medium hover:bg-white/5 text-red-400">
+                            Cerrar Sesión
+                        </button>
+                    </form>
+                }
+                else
+                {
+                    <a href="~/Account/Login" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">Login</a>
+                    <a href="~/Account/Register" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-white/5">Registro</a>
+                }
+            </div>
+        </div>
+    </header>
+
+    <div class="py-10">
+        <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+            @RenderBody()
+        </main>
+    </div>
+
+
+    <script>
+        const btn = document.getElementById('mobileMenuButton');
+        const menu = document.getElementById('mobileMenu');
+        if (btn) {
+          btn.addEventListener('click', ()=>{
+            if (menu.classList.contains('hidden')) menu.classList.remove('hidden');
+            else menu.classList.add('hidden');
+          });
+        }
+    </script>
+    
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

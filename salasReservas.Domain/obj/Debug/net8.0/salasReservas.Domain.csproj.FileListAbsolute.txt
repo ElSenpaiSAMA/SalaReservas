@@ -1,0 +1,24 @@
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\bin\Debug\net8.0\salasReservas.Domain.deps.json
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\bin\Debug\net8.0\salasReservas.Domain.dll
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\bin\Debug\net8.0\salasReservas.Domain.pdb
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.csproj.AssemblyReference.cache
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.AssemblyInfoInputs.cache
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.AssemblyInfo.cs
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.csproj.CoreCompileInputs.cache
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.dll
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\obj\Debug\net8.0\refint\salasReservas.Domain.dll
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.pdb
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Domain\obj\Debug\net8.0\ref\salasReservas.Domain.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\bin\Debug\net8.0\salasReservas.Domain.deps.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\bin\Debug\net8.0\salasReservas.Domain.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\bin\Debug\net8.0\salasReservas.Domain.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.csproj.AssemblyReference.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.AssemblyInfoInputs.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.AssemblyInfo.cs
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\obj\Debug\net8.0\refint\salasReservas.Domain.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\obj\Debug\net8.0\salasReservas.Domain.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Domain\obj\Debug\net8.0\ref\salasReservas.Domain.dll

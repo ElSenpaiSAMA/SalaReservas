@@ -1,0 +1,114 @@
+@page
+@model salasReservas.Web.Pages.ReservationsModel
+
+@{
+    ViewData["Title"] = "Reservas";
+}
+
+<div class="space-y-6">
+    <div class="flex items-center justify-between">
+        <div>
+            <h1 class="text-3xl font-extrabold tracking-tight">Mis Reservas</h1>
+            <p class="mt-1 text-gray-400">Visualiza y gestiona tus reservas de salas.</p>
+        </div>
+    </div>
+
+    @if (!string.IsNullOrEmpty(Model.Message))
+    {
+        <div class="bg-green-500/10 border border-green-500/20 text-green-400 px-4 py-3 rounded-lg">
+            @Model.Message
+        </div>
+    }
+
+    @if (!string.IsNullOrEmpty(Model.Error))
+    {
+        <div class="bg-red-500/10 border border-red-500/20 text-red-400 px-4 py-3 rounded-lg">
+            @Model.Error
+        </div>
+    }
+
+
+    <div class="space-y-4">
+        
+        @if (Model.UserReservations.Any())
+        {
+            <div class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6">
+                @foreach (var reservation in Model.UserReservations.OrderBy(r => r.Start))
+                {
+                    <div class="metal-accent p-6 rounded-xl">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-lg font-semibold">@reservation.Room?.Name</h3>
+                                <p class="text-gray-400">@reservation.Room?.Location</p>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-sm text-gray-400">Estado</div>
+                                <div class="text-sm font-bold @(reservation.Start > DateTime.Now ? "text-blue-400" : reservation.End > DateTime.Now ? "text-green-400" : "text-gray-400")">
+                                    @if (reservation.Start > DateTime.Now)
+                                    {
+                                        <span>Próxima</span>
+                                    }
+                                    else if (reservation.End > DateTime.Now)
+                                    {
+                                        <span>En curso</span>
+                                    }
+                                    else
+                                    {
+                                        <span>Finalizada</span>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2 mb-4">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Inicio:</span>
+                                <span>@reservation.Start.ToString("dd/MM/yyyy HH:mm")</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Fin:</span>
+                                <span>@reservation.End.ToString("dd/MM/yyyy HH:mm")</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Duración:</span>
+                                <span>@((reservation.End - reservation.Start).TotalHours.ToString("F1")) horas</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Creada:</span>
+                                <span>@reservation.CreatedAt.ToString("dd/MM/yyyy HH:mm")</span>
+                            </div>
+                        </div>
+
+                        @if (reservation.Start > DateTime.Now)
+                        {
+                            <form method="post" asp-page-handler="Cancel" 
+                                  onsubmit="return confirm('¿Estás seguro de que quieres cancelar esta reserva?')">
+                                <input type="hidden" name="reservationId" value="@reservation.Id" />
+                                <button type="submit" 
+                                        class="w-full px-3 py-2 bg-red-600/20 border border-red-500/30 text-red-400 rounded-lg hover:bg-red-600/30 transition text-sm">
+                                    Cancelar Reserva
+                                </button>
+                            </form>
+                        }
+                        else
+                        {
+                            <div class="w-full px-3 py-2 bg-gray-600/20 border border-gray-500/30 text-gray-400 rounded-lg text-sm text-center">
+                                No se puede cancelar
+                            </div>
+                        }
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="metal-accent p-8 rounded-xl text-center">
+                <p class="text-gray-400">No tienes reservas aún.</p>
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

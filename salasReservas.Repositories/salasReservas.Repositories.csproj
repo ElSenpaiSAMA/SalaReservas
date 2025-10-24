@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\salasReservas.Interfaces\salasReservas.Interfaces.csproj" />
+    <ProjectReference Include="..\salasReservas.Infrastructure\salasReservas.Infrastructure.csproj" />
+    <ProjectReference Include="..\salasReservas.Domain\salasReservas.Domain.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

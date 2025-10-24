@@ -1,0 +1,51 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Sistema de Reservas de Salas";
+}
+
+<div class="min-h-screen">
+    <div class="container mx-auto px-4 py-16">
+        <div class="text-center mb-16">
+            <div class="metal-accent glass p-12 rounded-2xl mb-8">
+                <h1 class="text-6xl font-bold text-white mb-6 bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
+                    Sistema de Reservas de Salas
+                </h1>
+                <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto leading-relaxed">
+                    Gestiona y reserva salas de manera eficiente. Sistema completo con autenticación, 
+                    roles de usuario y notificaciones por email.
+                </p>
+                
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    <div class="flex justify-center space-x-4">
+                        <a href="~/Reservations" 
+                           class="metal-accent text-white font-bold py-4 px-8 rounded-xl transition-all duration-300 hover:scale-105">
+                            Ver Mis Reservas
+                        </a>
+                        @if (User.IsInRole("Admin"))
+                        {
+                            <a href="~/Admin/Rooms" 
+                               class="metal-accent text-white font-bold py-4 px-8 rounded-xl transition-all duration-300 hover:scale-105">
+                                Administrar Salas
+                            </a>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <div class="flex justify-center space-x-4">
+                        <a href="~/Account/Login" 
+                           class="metal-accent text-white font-bold py-4 px-8 rounded-xl transition-all duration-300 hover:scale-105">
+                            Iniciar Sesión
+                        </a>
+                        <a href="~/Account/Register" 
+                           class="metal-accent text-white font-bold py-4 px-8 rounded-xl transition-all duration-300 hover:scale-105">
+                            Registrarse
+                        </a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

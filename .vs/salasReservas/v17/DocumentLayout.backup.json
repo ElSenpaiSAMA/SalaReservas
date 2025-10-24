@@ -1,0 +1,270 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salareserva.web\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|solutionrelative:salareserva.web\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salareserva.web\\pages\\reservations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|solutionrelative:salareserva.web\\pages\\reservations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F28AEE-3F1D-45CF-85BC-8B90E3F54902}|salasReservas.Services\\salasReservas.Services.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salasreservas.services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F28AEE-3F1D-45CF-85BC-8B90E3F54902}|salasReservas.Services\\salasReservas.Services.csproj|solutionrelative:salasreservas.services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6985E8C-211E-4B4D-A18B-7AEA21DFDA7C}|salasReservas.Repositories\\salasReservas.Repositories.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salasreservas.repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6985E8C-211E-4B4D-A18B-7AEA21DFDA7C}|salasReservas.Repositories\\salasReservas.Repositories.csproj|solutionrelative:salasreservas.repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE934696-21D9-4A94-B38D-4FD3AAE81AC4}|salasReservas.Domain\\salasReservas.Domain.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salasreservas.domain\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE934696-21D9-4A94-B38D-4FD3AAE81AC4}|salasReservas.Domain\\salasReservas.Domain.csproj|solutionrelative:salasreservas.domain\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salareserva.web\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|solutionrelative:salareserva.web\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salareserva.web\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|solutionrelative:salareserva.web\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salareserva.web\\middleware\\databaseinitializationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|solutionrelative:salareserva.web\\middleware\\databaseinitializationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salareserva.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|solutionrelative:salareserva.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salareserva.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{323B71EA-7AF0-4FF8-A764-CD967CDFD66E}|SalaReserva.Web\\SalaReserva.Web.csproj|solutionrelative:salareserva.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0099A79-40C8-4204-8389-CE0314FD4339}|salasReservas.Infrastructure\\salasReservas.Infrastructure.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salasreservas.infrastructure\\email\\resendsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0099A79-40C8-4204-8389-CE0314FD4339}|salasReservas.Infrastructure\\salasReservas.Infrastructure.csproj|solutionrelative:salasreservas.infrastructure\\email\\resendsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0099A79-40C8-4204-8389-CE0314FD4339}|salasReservas.Infrastructure\\salasReservas.Infrastructure.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salasreservas.infrastructure\\email\\resendemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0099A79-40C8-4204-8389-CE0314FD4339}|salasReservas.Infrastructure\\salasReservas.Infrastructure.csproj|solutionrelative:salasreservas.infrastructure\\email\\resendemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE934696-21D9-4A94-B38D-4FD3AAE81AC4}|salasReservas.Domain\\salasReservas.Domain.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salasreservas.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE934696-21D9-4A94-B38D-4FD3AAE81AC4}|salasReservas.Domain\\salasReservas.Domain.csproj|solutionrelative:salasreservas.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE934696-21D9-4A94-B38D-4FD3AAE81AC4}|salasReservas.Domain\\salasReservas.Domain.csproj|c:\\users\\matias speroni\\desktop\\nico\\salasreservas\\salasreservas\\salasreservas.domain\\entities\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE934696-21D9-4A94-B38D-4FD3AAE81AC4}|salasReservas.Domain\\salasReservas.Domain.csproj|solutionrelative:salasreservas.domain\\entities\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SalaReserva.Web\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SalaReserva.Web\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T10:02:32.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Reservations.cshtml",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Pages\\Reservations.cshtml",
+              "RelativeDocumentMoniker": "SalaReserva.Web\\Pages\\Reservations.cshtml",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Pages\\Reservations.cshtml",
+              "RelativeToolTip": "SalaReserva.Web\\Pages\\Reservations.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T10:02:24.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReservationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Repositories\\ReservationRepository.cs",
+              "RelativeDocumentMoniker": "salasReservas.Repositories\\ReservationRepository.cs",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Repositories\\ReservationRepository.cs",
+              "RelativeToolTip": "salasReservas.Repositories\\ReservationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:00:00.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReservationService.cs",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Services\\ReservationService.cs",
+              "RelativeDocumentMoniker": "salasReservas.Services\\ReservationService.cs",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Services\\ReservationService.cs",
+              "RelativeToolTip": "salasReservas.Services\\ReservationService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:57:50.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "SalaReserva.Web\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "SalaReserva.Web\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:49:45.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SalaReserva.Web\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SalaReserva.Web\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:49:34.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseInitializationMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Middleware\\DatabaseInitializationMiddleware.cs",
+              "RelativeDocumentMoniker": "SalaReserva.Web\\Middleware\\DatabaseInitializationMiddleware.cs",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Middleware\\DatabaseInitializationMiddleware.cs",
+              "RelativeToolTip": "SalaReserva.Web\\Middleware\\DatabaseInitializationMiddleware.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:49:01.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "SalaReserva.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\appsettings.json",
+              "RelativeToolTip": "SalaReserva.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T09:48:30.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "salasReservas.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "salasReservas.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:47:50.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Domain\\Entities\\Room.cs",
+              "RelativeDocumentMoniker": "salasReservas.Domain\\Entities\\Room.cs",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Domain\\Entities\\Room.cs",
+              "RelativeToolTip": "salasReservas.Domain\\Entities\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:47:48.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Domain\\Entities\\Reservation.cs",
+              "RelativeDocumentMoniker": "salasReservas.Domain\\Entities\\Reservation.cs",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Domain\\Entities\\Reservation.cs",
+              "RelativeToolTip": "salasReservas.Domain\\Entities\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:47:45.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResendEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Infrastructure\\Email\\ResendEmailService.cs",
+              "RelativeDocumentMoniker": "salasReservas.Infrastructure\\Email\\ResendEmailService.cs",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Infrastructure\\Email\\ResendEmailService.cs",
+              "RelativeToolTip": "salasReservas.Infrastructure\\Email\\ResendEmailService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwFEAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:41:25.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ResendSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Infrastructure\\Email\\ResendSettings.cs",
+              "RelativeDocumentMoniker": "salasReservas.Infrastructure\\Email\\ResendSettings.cs",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\salasReservas.Infrastructure\\Email\\ResendSettings.cs",
+              "RelativeToolTip": "salasReservas.Infrastructure\\Email\\ResendSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:41:26.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Program.cs",
+              "RelativeDocumentMoniker": "SalaReserva.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\Matias Speroni\\Desktop\\Nico\\salasReservas\\salasReservas\\SalaReserva.Web\\Program.cs",
+              "RelativeToolTip": "SalaReserva.Web\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:54:57.625Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

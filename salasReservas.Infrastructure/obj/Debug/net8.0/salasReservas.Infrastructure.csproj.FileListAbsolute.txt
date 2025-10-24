@@ -1,0 +1,38 @@
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Infrastructure.deps.json
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Infrastructure.runtimeconfig.json
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Infrastructure.dll
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Infrastructure.pdb
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Domain.dll
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Interfaces.dll
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Interfaces.pdb
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Domain.pdb
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.AssemblyInfo.cs
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\obj\Debug\net8.0\salasRes.3A4C9CF3.Up2Date
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.dll
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\obj\Debug\net8.0\refint\salasReservas.Infrastructure.dll
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.pdb
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.genruntimeconfig.cache
+C:\Users\mnico\Desktop\salasReservas2\salasReservas.Infrastructure\obj\Debug\net8.0\ref\salasReservas.Infrastructure.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Infrastructure.deps.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Infrastructure.runtimeconfig.json
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Infrastructure.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Infrastructure.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Domain.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Interfaces.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Interfaces.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\bin\Debug\net8.0\salasReservas.Domain.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.AssemblyInfo.cs
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\obj\Debug\net8.0\salasRes.3A4C9CF3.Up2Date
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\obj\Debug\net8.0\refint\salasReservas.Infrastructure.dll
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.pdb
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\obj\Debug\net8.0\salasReservas.Infrastructure.genruntimeconfig.cache
+C:\Users\Matias Speroni\Desktop\Nico\salasReservas\salasReservas\salasReservas.Infrastructure\obj\Debug\net8.0\ref\salasReservas.Infrastructure.dll
